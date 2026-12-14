@@ -80,4 +80,20 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://aidevance.github.io/waykey/for-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/for-agents/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/for-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/for-agents/"/>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aidevance.github.io/ru/waykey/for-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/for-agents/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/for-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/for-agents/"/>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

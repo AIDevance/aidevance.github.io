@@ -39,3 +39,5 @@ li { margin: 0 0 6px; }
 li b { color: var(--fg); }
 .list li { color: var(--muted); }
 footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+pre { overflow-x: auto; background: var(--card); padding: 12px; border-radius: 8px; font-size: 13px; line-height: 1.4; }
+.agents { margin-top: -4px; font-size: 15px; }

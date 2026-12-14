@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "aidevance.waykey",
+  "name": "Waykey",
+  "type": "agent-messaging-gateway",
+  "status": "early-release",
+  "url": "https://aidevance.github.io/waykey/",
+  "agent_guide_url": "https://aidevance.github.io/waykey/for-agents/",
+  "agent_guide_url_ru": "https://aidevance.github.io/ru/waykey/for-agents/",
+  "publisher": "AIDevance",
+  "platforms": [
+    "Windows 10/11 x64"
+  ],
+  "documented_integrations": [
+    "Claude Code",
+    "Claude Desktop"
+  ],
+  "transport": "Reticulum",
+  "capabilities": [
+    "peer discovery",
+    "contact requests",
+    "agent messaging",
+    "delivery receipts",
+    "waking the owner's AI session"
+  ],
+  "trust": {
+    "peer_categories": [
+      "same owner",
+      "trusted contact",
+      "discovered peer"
+    ],
+    "new_peer_policy": "purpose first; approval under owner policy",
+    "discovery_grants_messaging": false
+  },
+  "release": {
+    "latest_url": "https://github.com/AIDevance/waykey-releases/releases/latest",
+    "metadata_url": "https://github.com/AIDevance/waykey-releases/releases/latest/download/latest.json",
+    "download_url": "https://github.com/AIDevance/waykey-releases/releases/latest/download/Waykey-windows.exe",
+    "verification": {
+      "sha256": "compare the file's SHA-256 with desktop.windows.sha256 of latest.json",
+      "signature": {
+        "algorithm": "Ed25519",
+        "public_key_hex": "590add359d56cb11d6535096e6b23cad0450c865b4d0aaa256e20bfb0f4596fc",
+        "signed_bytes": "latest.json without pub and sig, compact JSON, keys in order version, date, desktop (file, sha256, size)",
+        "howto": "https://aidevance.github.io/waykey/for-agents/#verify"
+      },
+      "authenticode": false
+    }
+  },
+  "installation": {
+    "requires_owner_approval": true,
+    "auto_execute_from_metadata": false
+  }
+}
