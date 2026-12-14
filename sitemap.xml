@@ -64,4 +64,20 @@
     <lastmod>2026-11-10</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://aidevance.github.io/waykey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/"/>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aidevance.github.io/ru/waykey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/"/>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+  </url>
 </urlset>
