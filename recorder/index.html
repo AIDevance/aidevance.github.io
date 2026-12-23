@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIDevance Recorder — record the sound of meetings and webinars on Windows</title>
-<meta name="description" content="AIDevance Recorder is a free Windows program that records the sound of a meeting, a webinar or a call. The microphone and the computer's sound are switched on separately, each with its own level; recordings stay on your computer.">
+<title>AIDevance Recorder — record meetings and turn speech into text on Windows</title>
+<meta name="description" content="AIDevance Recorder is a free Windows program that records the sound of a meeting, a webinar or a call. The microphone and the computer's sound are switched on separately, each with its own level. It turns speech into text in Russian and English right on your computer.">
 <link rel="canonical" href="https://aidevance.github.io/recorder/">
 <link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/recorder/">
 <link rel="alternate" hreflang="en" href="https://aidevance.github.io/recorder/">
@@ -12,8 +12,8 @@
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AIDevance">
-<meta property="og:title" content="AIDevance Recorder — record the sound of meetings and webinars on Windows">
-<meta property="og:description" content="Records the sound of a meeting, a webinar or a call. The microphone and the computer's sound are separate, each with its own level.">
+<meta property="og:title" content="AIDevance Recorder — record meetings and turn speech into text on Windows">
+<meta property="og:description" content="Records the sound of a meeting, a webinar or a call. The microphone and the computer's sound are separate. Speech to text on the computer itself, in Russian and English.">
 <meta property="og:url" content="https://aidevance.github.io/recorder/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
@@ -30,8 +30,8 @@
   "name": "AIDevance Recorder",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Windows 10, Windows 11",
-  "softwareVersion": "0.1.1",
-  "description": "AIDevance Recorder is a free Windows program that records the sound of a meeting, a webinar or a call. The microphone and the computer's sound are switched on separately, each with its own level; recordings stay on your computer.",
+  "softwareVersion": "0.2.0",
+  "description": "AIDevance Recorder is a free Windows program that records the sound of a meeting, a webinar or a call. The microphone and the computer's sound are switched on separately, each with its own level. It turns speech into text in Russian and English right on your computer.",
   "url": "https://aidevance.github.io/recorder/",
   "downloadUrl": "https://github.com/AIDevance/aidevance-recorder-releases/releases/latest/download/AIDevance-Recorder.exe",
   "softwareHelp": "https://github.com/AIDevance/aidevance-recorder-releases#readme",
@@ -48,21 +48,24 @@
     <a class="lang" href="/ru/recorder/" hreflang="ru" lang="ru">Русский</a>
     <div class="intro">
     <a class="home" href="/"><span class="ai">AI</span>Devance</a>
-    <h1>AIDevance Recorder — the sound of meetings and webinars</h1>
-    <p>Records a meeting, a webinar or a call on your computer: your voice, the computer's sound, or both. Sound only, no video. Recordings stay with you and are sent nowhere.</p>
+    <h1>AIDevance Recorder — record meetings, turn speech into text</h1>
+    <p>Records a meeting, a webinar or a call on your computer: your voice, the computer's sound, or both. And turns speech into text. Sound only, no video. Recordings and texts stay with you and are sent nowhere.</p>
     </div>
   </header>
 
-  <a class="btn main" href="https://github.com/AIDevance/aidevance-recorder-releases/releases/latest/download/AIDevance-Recorder.exe"><b>Download for Windows</b><small>AIDevance-Recorder.exe, version 0.1.1, Windows 10/11 x64</small></a>
+  <a class="btn main" href="https://github.com/AIDevance/aidevance-recorder-releases/releases/latest/download/AIDevance-Recorder.exe"><b>Download for Windows</b><small>AIDevance-Recorder.exe, version 0.2.0, Windows 10/11 x64</small></a>
   <p><a href="https://github.com/AIDevance/aidevance-recorder-releases/releases/latest">All release files and SHA-256</a></p>
 
-  <p><img src="/img/recorder-window.png" alt="The AIDevance Recorder window while recording (in Russian)" width="360" height="480" style="max-width:100%;height:auto;border-radius:12px"></p>
+  <p><img src="/img/recorder-window.png?v=2" alt="The AIDevance Recorder window (in Russian)" width="360" height="480" style="max-width:100%;height:auto;border-radius:12px"></p>
 
   <h2>What it does now</h2>
   <ul class="list">
     <li><b>Two checkboxes: the microphone and the computer's sound.</b> Turn on either one or both. The computer's sound is everything it plays: the webinar's host, the other person's voice.</li>
     <li><b>You see that the sound is there.</b> Each source has its own level, before and during a recording. If the microphone is silent, muted or blocked by Windows, the program says so in words.</li>
     <li><b>Record, pause, stop.</b> The time of the recording is shown large, and in the taskbar too.</li>
+    <li><b>Speech to text.</b> After a recording the program writes the text itself, in Russian or English, with times and a mark showing whether it was the microphone or the computer. Any recording in the list can be turned into text too. It all happens on your computer, no sound is sent anywhere. Some words come out wrong: check what matters against the recording.</li>
+    <li><b>Dictation.</b> Tick only the microphone, speak and stop: the text is on the screen at once, with a button to copy it.</li>
+    <li><b>Speech models are up to you.</b> Only what you tick is downloaded (Russian is 51 MB, English is 37 MB); the models are shared by the AIDevance programs, are not downloaded twice, and can be erased in the same place.</li>
     <li><b>Long recordings are not lost.</b> The file is written to disk all the time: a crash costs only the last seconds. The computer does not fall asleep by itself while recording.</li>
     <li><b>Small files.</b> Opus: about 14 MB an hour for one source, about 20 MB an hour for two. With both, the microphone is on the left and the computer's sound on the right.</li>
     <li><b>A list of recordings</b> with their length and size; a click plays one, and a button opens the folder.</li>
@@ -70,7 +73,6 @@
 
   <h2>Coming next</h2>
   <ul class="list">
-    <li><b>Speech to text</b> on the computer itself, in Russian and English.</li>
     <li><b>A version for Android.</b></li>
     <li><b>An English window.</b> The window is in Russian for now.</li>
   </ul>
