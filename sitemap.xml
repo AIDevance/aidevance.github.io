@@ -112,4 +112,20 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://aidevance.github.io/recorder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/recorder/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/recorder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/recorder/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aidevance.github.io/ru/recorder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/recorder/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/recorder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/recorder/"/>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
 </urlset>
