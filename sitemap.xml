@@ -96,4 +96,20 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://aidevance.github.io/waykey/connectors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/connectors/"/>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aidevance.github.io/ru/waykey/connectors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/connectors/"/>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

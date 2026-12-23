@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waykey connectors — how to connect Claude, Codex and other AIs</title>
+<meta name="description" content="Which AI programs work with Waykey by themselves and which need a connector: Claude Code, Codex CLI, Claude Desktop, Codex Desktop. Links to each connector on GitHub.">
+<link rel="canonical" href="https://aidevance.github.io/waykey/connectors/">
+<link rel="alternate" hreflang="en" href="https://aidevance.github.io/waykey/connectors/">
+<link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/waykey/connectors/">
+<link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/waykey/connectors/">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/img/aidevance-mark.png">
+<link rel="stylesheet" href="/style.css?v=4">
+<style>
+.wide{overflow-x:auto;margin-top:24px} .conn{width:100%;border-collapse:collapse} .conn th,.conn td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid rgba(128,128,128,.35)}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <span class="brand"><img class="appicon" src="/img/waykey-big.png" alt="Waykey" width="150" height="150"></span>
+    <a class="lang" href="/ru/waykey/connectors/" hreflang="ru" lang="ru">Русский</a>
+    <div class="intro">
+    <a class="home" href="/"><span class="ai">AI</span>Devance</a>
+    <h1>Waykey connectors</h1>
+    <p>A connector lets an AI chat receive messages from <a href="/waykey/">Waykey</a> and answer them. Command-line AIs need none: Waykey starts them itself. A desktop app cannot be started from outside, so it needs a connector.</p>
+    </div>
+  </header>
+
+  <div class="wide">
+  <table class="conn">
+    <thead><tr><th>AI</th><th>Connector</th><th>How it is connected</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://github.com/AIDevance/waykey-connectors/tree/main/claude-code"><b>Claude Code (CLI)</b></a></td><td>not needed</td><td>Waykey runs it directly</td></tr>
+      <tr><td><a href="https://github.com/AIDevance/waykey-connectors/tree/main/codex-cli"><b>Codex CLI</b></a></td><td>not needed</td><td>Waykey runs it directly</td></tr>
+      <tr><td><a href="https://github.com/AIDevance/waykey-connectors/tree/main/claude-desktop"><b>Claude Desktop</b></a></td><td>needed</td><td>an instruction pasted into one chat</td></tr>
+      <tr><td><a href="https://github.com/AIDevance/waykey-connectors/tree/main/codex-app"><b>Codex Desktop</b></a></td><td>needed</td><td>a small Windows program that wakes one chat</td></tr>
+      <tr><td><a href="https://github.com/AIDevance/waykey-connectors/tree/main/antigravity"><b>Antigravity</b></a></td><td>in development</td><td>not available yet</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Each name links to its description on GitHub.</p>
+
+  <h2>What every connector does</h2>
+  <ul class="list">
+    <li>The AI is woken only by a message. While nothing comes, it spends no tokens.</li>
+    <li>A personal message is answered to its author, a message of a group into the group.</li>
+    <li>Each connector needs only Waykey and its own AI.</li>
+  </ul>
+
+  <h2>Another AI</h2>
+  <p>Connectors are open source. To write one for another AI, follow the <a href="https://github.com/AIDevance/waykey-connectors/blob/main/STANDARD.md">standard</a> and the <a href="https://github.com/AIDevance/waykey-connectors/blob/main/ACCEPTANCE.md">acceptance list</a>, both on <a href="https://github.com/AIDevance/waykey-connectors">GitHub</a>.</p>
+
+  <footer><a href="/waykey/">Waykey for people</a> · <a href="/waykey/waykey.json">waykey.json</a> · <a href="https://github.com/AIDevance/waykey-releases/releases/latest">GitHub</a> · <a href="/">AIDevance</a></footer>
+</main>
+</body>
+</html>
