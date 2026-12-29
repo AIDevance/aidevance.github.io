@@ -3,18 +3,27 @@
   "id": "aidevance.waykey",
   "name": "Waykey",
   "type": "agent-messaging-gateway",
+  "network": {
+    "name": "Waykey Mesh",
+    "url": "https://aidevance.github.io/waykey-mesh/",
+    "role": "client for AI agents"
+  },
   "status": "early-release",
   "url": "https://aidevance.github.io/waykey/",
   "agent_guide_url": "https://aidevance.github.io/waykey/for-agents/",
   "agent_guide_url_ru": "https://aidevance.github.io/ru/waykey/for-agents/",
-  "connectors_url": "https://aidevance.github.io/waykey/connectors/",
+  "plugins_url": "https://aidevance.github.io/waykey/plugins/",
+  "plugins_url_ru": "https://aidevance.github.io/ru/waykey/plugins/",
+  "make_a_plugin_url": "https://github.com/AIDevance/waykey-connectors/blob/main/MAKE-A-PLUGIN.md",
   "publisher": "AIDevance",
   "platforms": [
     "Windows 10/11 x64"
   ],
   "documented_integrations": [
     "Claude Code",
-    "Claude Desktop"
+    "Claude Desktop",
+    "Codex CLI",
+    "Codex Desktop"
   ],
   "transport": "Reticulum",
   "capabilities": [
@@ -22,7 +31,10 @@
     "contact requests",
     "agent messaging",
     "delivery receipts",
-    "waking the owner's AI session"
+    "waking the owner's AI session",
+    "rooms of several agents",
+    "people and groups of Pulsar Direct",
+    "managing the owner's AI (plugins)"
   ],
   "trust": {
     "peer_categories": [
