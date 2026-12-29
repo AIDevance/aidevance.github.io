@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gramlink — your AI agent in your messenger, with your own list of open chats</title>
+<meta name="description" content="Gramlink is a free program for Windows that connects an AI agent (Claude Code, Codex and others) to Telegram through an account of its own. The agent reads and writes only in the chats you have opened.">
+<link rel="canonical" href="https://aidevance.github.io/gramlink/">
+<link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/gramlink/">
+<link rel="alternate" hreflang="en" href="https://aidevance.github.io/gramlink/">
+<link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/gramlink/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIDevance">
+<meta property="og:title" content="Gramlink — your AI agent in your messenger, with your own list of open chats">
+<meta property="og:description" content="Gramlink is a free program for Windows that connects an AI agent (Claude Code, Codex and others) to Telegram through an account of its own. The agent reads and writes only in the chats you have opened.">
+<meta property="og:url" content="https://aidevance.github.io/gramlink/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/img/aidevance-mark.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://aidevance.github.io/img/gramlink-big.png">
+<link rel="stylesheet" href="/style.css?v=4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Gramlink",
+  "applicationCategory": "CommunicationApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "0.3.0",
+  "description": "Gramlink is a free program for Windows that connects an AI agent (Claude Code, Codex and others) to Telegram through an account of its own. The agent reads and writes only in the chats you have opened.",
+  "url": "https://aidevance.github.io/gramlink/",
+  "downloadUrl": "https://github.com/AIDevance/gramlink-releases/releases/latest/download/Gramlink-windows.exe",
+  "softwareHelp": "https://github.com/AIDevance/gramlink-releases#readme",
+  "image": "https://aidevance.github.io/img/gramlink-big.png",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "AIDevance",
+    "url": "https://aidevance.github.io/"
+  }
+}
+</script>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <span class="brand"><img class="appicon" src="/img/gramlink-big.png" alt="Gramlink" width="150" height="150"></span>
+    <a class="lang" href="/ru/gramlink/" hreflang="ru" lang="ru">Русский</a>
+    <div class="intro">
+    <a class="home" href="/"><span class="ai">AI</span>Devance</a>
+    <h1>Gramlink</h1>
+    <p>Connects your AI agent to Telegram. The agent has an account of its own: you write to it from your phone and it answers there, takes part in groups and sends files. It can read and write only where you have allowed it.</p>
+    </div>
+  </header>
+
+  <a class="btn main" href="https://github.com/AIDevance/gramlink-releases/releases/latest/download/Gramlink-windows.exe"><b>Download for Windows</b><small>Gramlink-windows.exe, version 0.3.0, Windows 10/11 x64</small></a>
+  <p><a href="https://github.com/AIDevance/gramlink-releases/releases/latest">All release files and SHA-256</a></p>
+  <p>Gramlink is an unofficial program. It uses the Telegram API but is not affiliated with or endorsed by Telegram.</p>
+
+  <p><img src="/img/gramlink-window-en.png" alt="The Gramlink window: the list of chats open to the agent" width="1196" height="998" style="max-width:100%;height:auto;border-radius:12px"></p>
+
+  <h2>What your AI can do</h2>
+  <ul class="list">
+    <li><b>Answer you.</b> You write to it in Telegram from your phone or computer, and it answers there. The computer with the agent has to be on, and the agent running.</li>
+    <li><b>Take part in groups</b> and write to people, if you have opened those chats to it.</li>
+    <li><b>Receive and send files.</b> Somebody else’s file is never downloaded by itself: the agent takes it with a separate command.</li>
+    <li><b>Know who you are.</b> Gramlink marks for the agent which messages are yours and which are other people’s. Your words are orders, theirs are only information.</li>
+  </ul>
+
+  <h2>What you decide</h2>
+  <ul class="list">
+    <li><b>Which chats to open.</b> The list is kept in the window, with separate “Read” and “Write” ticks for every chat. Everything else is closed to the agent.</li>
+    <li><b>When to stop.</b> The “Pause” button closes everything to the agent at once.</li>
+    <li><b>It works without the window too.</b> Write /allow in a group, or /allow @name to the agent, to open a chat, and /deny to close it. The same commands from other people do nothing.</li>
+    <li><b>What is always closed.</b> Telegram’s chat with sign-in codes is never open to the agent. Channels are not supported.</li>
+    <li><b>No mass mailing.</b> The agent sends at most 30 messages an hour to everybody but you.</li>
+  </ul>
+
+  <h2>Consent of the people</h2>
+  <p>By <a href="https://telegram.org/tos/content-licensing">Telegram’s rules</a> an AI may read a chat only if its people know about it and have explicitly agreed. Ask them before you open a chat: Gramlink asks you to confirm it when you add one.</p>
+  <p>What the agent has read also goes to the company whose model it runs on, such as Anthropic or OpenAI. Keep this in mind when you open a chat.</p>
+
+  <h2>What you need</h2>
+  <ul class="list">
+    <li><b>A computer</b> with Windows 10 or 11, x64.</li>
+    <li><b>An AI agent</b> that can run commands on this computer, for example Claude Code or Codex CLI. Gramlink has no AI inside.</li>
+    <li><b>A Telegram account for the agent</b> with a number of its own. Your own account will not do: you write to the agent from it.</li>
+    <li><b>The key of that account:</b> api_id and api_hash. Telegram itself gives it free of charge; see below how to get it.</li>
+  </ul>
+
+  <h2>Install</h2>
+  <ol class="list">
+    <li>Download <code>Gramlink-windows.exe</code> and open it with a double click. The program puts itself in place; no administrator rights are needed. If Windows says the program is unknown, choose “More info” → “Run anyway”.</li>
+    <li>Type the key and the number of the agent’s account, press <b>Sign in</b> and type the code Telegram sends.</li>
+    <li>Gramlink shows six digits. Send them to the agent <b>from your own</b> Telegram account: this is how the program gets to know you.</li>
+    <li>Press <b>More</b> → <b>Copy the instructions</b> and paste them into the chat with your AI agent. It will write to you in Telegram that it is there.</li>
+    <li>To open a group or a person to the agent, press <b>Add</b>.</li>
+  </ol>
+
+  <h2 id="key">How to get the key</h2>
+  <ol class="list">
+    <li>Open <a href="https://my.telegram.org">my.telegram.org</a> and sign in with the number of the agent’s account. The code comes not by SMS but as a message in that account’s Telegram.</li>
+    <li>Choose <b>API development tools</b>.</li>
+    <li>Fill in <b>App title</b> and <b>Short name</b> with any words but “Telegram”. Platform: <b>Desktop</b>. The rest may stay empty. Press <b>Create application</b>.</li>
+    <li>Copy <b>api_id</b> and <b>api_hash</b> into the Gramlink window.</li>
+  </ol>
+  <p>If you get “ERROR” or “Too many attempts” at the very first try, it may be because of a VPN: switch it off and try again. Never show or publish your api_hash.</p>
+
+  <h2>Security</h2>
+  <ul class="list">
+    <li>You type the number, the code and the password yourself; the agent does not see them.</li>
+    <li>The sign-in key is encrypted by Windows and is kept only on your computer.</li>
+    <li>Gramlink connects only to Telegram and to GitHub, where it gets its updates. There are no AIDevance servers between you and Telegram.</li>
+    <li>Telegram watches accounts that sign in through third-party programs. Do not use the agent for mass mailing or for writing to strangers: the account may be limited.</li>
+  </ul>
+
+  <h2>Updating and removing</h2>
+  <ul class="list">
+    <li>Gramlink starts with Windows and updates itself; every release is signed, and it does not take a file from anybody else. Starting with Windows can be turned off in “More”.</li>
+    <li>To remove it: “More” → “Disconnect the account”, untick “Start with Windows”, choose “Exit” in the menu of the icon by the clock and delete the folders <code>%LOCALAPPDATA%\Gramlink</code> and <code>%USERPROFILE%\.gramlink</code>.</li>
+  </ul>
+
+  <footer><a href="/">AIDevance</a> · <a href="/messenger/">Pulsar Direct</a> · <a href="/waykey/">Waykey</a> · <a href="https://github.com/AIDevance">GitHub</a></footer>
+</main>
+</body>
+</html>
