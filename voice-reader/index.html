@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Reader: an audiobook with its text next to it, for people who learn English</title>
+<meta name="description" content="You listen to an English audiobook and miss a phrase? Open the text: the app finds the place that you hear in the book and marks the sentence. Your books and recordings stay on your phone.">
+<link rel="canonical" href="https://aidevance.github.io/voice-reader/">
+<link rel="alternate" hreflang="ru" href="https://aidevance.github.io/ru/voice-reader/">
+<link rel="alternate" hreflang="en" href="https://aidevance.github.io/voice-reader/">
+<link rel="alternate" hreflang="x-default" href="https://aidevance.github.io/voice-reader/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIDevance">
+<meta property="og:title" content="Voice Reader: an audiobook with its text next to it, for people who learn English">
+<meta property="og:description" content="You listen to an English audiobook and miss a phrase? Open the text: the app finds the place that you hear in the book and marks the sentence. Your books and recordings stay on your phone.">
+<meta property="og:url" content="https://aidevance.github.io/voice-reader/">
+<meta property="og:image" content="https://aidevance.github.io/img/voice-reader-big.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=4">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <span class="brand"><img class="appicon" src="/img/voice-reader-big.png" alt="Voice Reader" width="150" height="150"></span>
+    <a class="lang" href="/ru/voice-reader/" hreflang="ru" lang="ru">Русский</a>
+    <div class="intro">
+    <a class="home" href="/"><span class="ai">AI</span>Devance</a>
+    <h1>Voice Reader: an audiobook with its text next to it, for people who learn English</h1>
+    <p>You listen to an English audiobook and miss a phrase? Open the text: the app finds the place that you hear in the book and marks the sentence. Your books and recordings stay on your phone.</p>
+    </div>
+  </header>
+
+  <a class="btn main" href="https://github.com/AIDevance/Voice/releases/latest/download/voice-reader-1.0.0.apk"><b>Download for Android</b><small>voice-reader-1.0.0.apk, version 1.0.0, Android 9 or later</small></a>
+  <p><a href="https://github.com/AIDevance/Voice/releases/latest">All release files, the source code of this version and SHA-256</a></p>
+  <p>This is a modified version of the open source app <a href="https://github.com/PaulWoitaschek/Voice">Voice</a> by Paul Woitaschek. We have been changing it since 31 December 2026. Paul Woitaschek did not make this version and gives no support for it. If you need only an audiobook player, <a href="https://voice.woitaschek.de/#download">install Voice</a>.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;margin:24px 0">
+    <figure style="margin:0;width:164px"><img src="/img/voice-reader-1.png" alt="The text follows the voice" width="540" height="1200" style="width:100%;height:auto;border-radius:12px;border:1px solid #d5dbe3"><figcaption style="font-size:14px;margin-top:6px">The text follows the voice</figcaption></figure>
+    <figure style="margin:0;width:164px"><img src="/img/voice-reader-2.png" alt="The player" width="540" height="1200" style="width:100%;height:auto;border-radius:12px;border:1px solid #d5dbe3"><figcaption style="font-size:14px;margin-top:6px">The player</figcaption></figure>
+    <figure style="margin:0;width:164px"><img src="/img/voice-reader-3.png" alt="What to do with a phrase" width="540" height="1200" style="width:100%;height:auto;border-radius:12px;border:1px solid #d5dbe3"><figcaption style="font-size:14px;margin-top:6px">What to do with a phrase</figcaption></figure>
+    <figure style="margin:0;width:164px"><img src="/img/voice-reader-4.png" alt="The request to an AI, before it is sent" width="540" height="1200" style="width:100%;height:auto;border-radius:12px;border:1px solid #d5dbe3"><figcaption style="font-size:14px;margin-top:6px">The request to an AI, before it is sent</figcaption></figure>
+    <figure style="margin:0;width:164px"><img src="/img/voice-reader-5.png" alt="Preparing the whole book" width="540" height="1200" style="width:100%;height:auto;border-radius:12px;border:1px solid #d5dbe3"><figcaption style="font-size:14px;margin-top:6px">Preparing the whole book</figcaption></figure>
+  </div>
+
+  <h2>What we added</h2>
+  <ul class="list">
+    <li><b>The text next to the sound.</b> Open your own book in the player: EPUB, FB2 or FB2.ZIP.</li>
+    <li><b>The text follows the voice.</b> The app listens to the audiobook, finds the place in the text and marks the sentence. For now only in English books. It needs a phone with a 64-bit ARM processor, as most phones have: on others the app installs, but the text does not follow the voice.</li>
+    <li><b>Collections.</b> Several works in one file? The app searches the whole file and finds the right one.</li>
+    <li><b>You can correct the place.</b> If the app is wrong, select the sentence that you hear and link it to the sound. You can remove the link again.</li>
+    <li><b>Help with a phrase.</b> Copy the selected text, translate it, hear it again, share it or give it to an AI app. You see the request to the AI before you send it.</li>
+    <li><b>It works on the phone.</b> The app downloads one speech model of 29 MB. After that it finds the place without internet.</li>
+  </ul>
+
+  <h2>What stays from Voice</h2>
+  <p>The library, bookmarks, chapters, speed, the sleep timer and Audiobookshelf. Voice Reader installs next to Voice and does not touch its data.</p>
+
+  <h2>How to start</h2>
+  <ol class="list">
+    <li>Download the APK and open it. Android asks you to allow your browser to install it.</li>
+    <li>Add the folder with your audiobooks.</li>
+    <li>Open a book, tap the text button and choose the EPUB or FB2 file.</li>
+    <li>Agree to download the speech model and press Play.</li>
+  </ol>
+  <p>The app contains no books. You need your own recording and your own text.</p>
+
+  <h2>Open source</h2>
+  <p>The source code is on <a href="https://github.com/AIDevance/Voice">GitHub</a>. The license is the same as that of Voice, the GNU GPL version 3, without a warranty. Errors and ideas: <a href="https://github.com/AIDevance/Voice/issues">Issues</a>. <a href="https://github.com/AIDevance/Voice/blob/main/PRIVACY.md">What leaves your phone</a>. <a href="https://github.com/AIDevance/Voice/blob/main/THIRD-PARTY.md">Parts made by others and their licenses</a>.</p>
+
+  <footer><a href="/">AIDevance</a> · <a href="/messenger/">Pulsar Direct</a> · <a href="/recorder/">Recorder</a> · <a href="https://github.com/AIDevance">GitHub</a></footer>
+</main>
+</body>
+</html>
